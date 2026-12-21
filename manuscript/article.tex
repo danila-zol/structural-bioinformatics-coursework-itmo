@@ -1,0 +1,678 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage{tgheros}
+\usepackage{fancyhdr}
+\usepackage[a4paper,margin=25mm,top=22mm,bottom=24mm]{geometry}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage{placeins}
+\usepackage[super,sort&compress]{natbib}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+
+\graphicspath{{figures/}{../figures/}}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\textfloatsep}{14pt plus 4pt minus 3pt}
+\setlength{\intextsep}{12pt plus 3pt minus 2pt}
+\setlength{\bibsep}{0.5pt}
+\setcitestyle{comma}
+\renewcommand{\bibnumfmt}[1]{#1.}
+\clubpenalty=10000
+\widowpenalty=10000
+\setcounter{topnumber}{2}
+\renewcommand{\topfraction}{0.84}
+\renewcommand{\textfraction}{0.12}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{secnumdepth}{0}
+
+\newcommand{\runningtitle}{CD274 deletion and structural support}
+\newcommand{\figurecallout}[1]{Figure~\ref{#1}}
+\newcommand{\tablecallout}[1]{Table~\ref{#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\hypersetup{
+  pdftitle={An inherited CD274 splice deletion preserves receptor-contact sequences but removes structural support},
+  pdfauthor={Danila Zolotarev},
+  pdfsubject={Research Article}
+}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\runningtitle}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\begin{document}
+\thispagestyle{plain}
+{\sffamily\small\textbf{Research Article}\hfill 20 December 2026\par}
+\vspace{0.8em}
+{\raggedright\LARGE\bfseries
+An inherited \textit{CD274} splice deletion preserves receptor-contact sequences but removes structural support
+\par}
+\vspace{0.5em}
+{\large Danila Zolotarev\par}
+{\small Structural Bioinformatics in the Aspect of Medical Genetics,
+ITMO University\par}
+
+{\small
+\textbf{Running title.} \runningtitle\par
+\textbf{Word count.} 2,727 words in the main text and 209 in the abstract\par
+4 figures, 1 table, 26 references\par}
+
+\section*{Abstract}
+
+\textbf{Purpose:} An inherited splice variant in \textit{CD274}, encoding programmed
+death-ligand 1, causes loss of immune checkpoint function despite preservation of its
+receptor-binding domain sequence. I asked which structural features are removed by its
+51-residue deletion. \textbf{Methods:} I reconstructed the reported transcript consequence,
+mapped the deletion onto four experimental ectodomain structures, enumerated native residue
+contacts at three distance cutoffs, and compared receptor and therapeutic-antibody contact
+maps. All 51-residue windows in a defined membrane-proximal region served as descriptive
+positional controls. \textbf{Results:} Translation reproduced p.Gly177\_Pro227del, yielding
+239 rather than 290 residues. The deletion removes 49 of 93 residues in the second
+immunoglobulin-like domain, three annotated glycosylation sites and Cys209, leaving its
+native disulfide partner Cys155. Across seven crystallographic chains, 76.7--78.1\% of that
+domain’s native residue contacts involve deleted residues at a 5 Å cutoff. All 22
+receptor-contact residues in the human complex remain in the encoded sequence, as do the
+mapped atezolizumab-contact residues. Twenty of 56 positional windows also remove all three
+membrane-proximal glycosylation sites; the patient interval is not uniquely disruptive.
+\textbf{Conclusion:} A reference-structure audit identifies extensive loss of supporting
+architecture outside the receptor-binding domain. The findings explain why retained contact
+sequences cannot establish retained function, while leaving the contributions of altered
+folding, glycosylation and trafficking unresolved.
+
+\textbf{Keywords:} CD274; inherited immune deficiency; alternative splicing; neonatal
+diabetes; disulfide bond; structural bioinformatics
+
+\section*{Introduction}
+
+Programmed death-ligand 1 (PD-L1), encoded by \textit{CD274}, regulates lymphocyte activity
+through the programmed death 1 receptor (PD-1). The original ligand study established
+inhibitory signaling, while tissue-expression experiments linked this pathway to peripheral
+tolerance.\citep{freeman2000,keir2006} Its extracellular architecture comprises an
+immunoglobulin variable-like domain (IgV) followed by a membrane-proximal immunoglobulin
+C2-like domain (C2). The human receptor complex places the principal recognition surface on
+IgV.\citep{zak2015} This creates a potentially misleading shortcut in variant
+interpretation: a change outside the mapped interface may appear unlikely to abolish
+recognition. A membrane protein must, however, be produced, processed and displayed in an
+appropriate form before its interface can function.
+
+Two siblings with neonatal diabetes carried homozygous
+\textit{CD274} c.682+1G\textgreater{}A.\citep{johnson2024} RNA and cellular assays
+identified an in-frame deletion and deficient checkpoint function. The resulting protein
+lacks residues Gly177--Pro227, downstream of IgV. I used the published RNA consequence to
+map the deletion onto public reference structures.
+
+Prior PD-L1 studies identify properties that depend on more than the receptor interface.
+Gong and colleagues characterized secreted splice isoforms with antibody-decoy
+activity.\citep{gong2019} Li and colleagues linked extracellular glycosylation to PD-L1
+stability, and Shu and colleagues linked a specific glycosylation change to altered
+localization.\citep{li2016,shu2024} Human and mouse PD-L1 adopt similar folds but differ in
+recognition by therapeutic agents.\citep{magiera2021}
+
+The inherited variant connects alternative splicing and changes in PD-L1 glycosylation,
+two processes I discussed in my cancer seminars. The tumor-associated splice
+isoforms studied by Gong and colleagues were soluble antibody decoys.\citep{gong2019}
+Here, an inherited splice-site variant causes loss of checkpoint function in siblings
+with neonatal diabetes, and the encoded protein retains its membrane-anchor
+sequence.\citep{johnson2024} The deletion also removes Asn219, the glycosylation site
+that Shu and colleagues linked to nuclear localization in cancer
+cells.\citep{shu2024} Because Asn219 is lost as part of a 51-residue deletion, this
+case raises a broader structural question about what remains of C2 when the IgV
+receptor-binding sequence is preserved.
+
+I hypothesized that the inherited deletion removes native C2 contacts, glycosylation sites
+and a disulfide partner while sparing mapped receptor-contact residues. I tested this by
+reconstructing the transcript consequence, measuring contacts in experimental structures,
+mapping receptor and antibody interfaces, and comparing deletions of the same length across
+the membrane-proximal region.
+
+\section*{Materials and Methods}
+
+\subsection*{Sequence reconstruction and reference annotations}
+
+UniProt \href{https://www.uniprot.org/uniprotkb/Q9NZQ7/entry}{Q9NZQ7} (sequence version 1,
+entry version 208) provided canonical human PD-L1.\citep{uniprot2025} RefSeq
+\href{https://www.ncbi.nlm.nih.gov/nuccore/NM_014143.4}{NM\_014143.4} and
+\href{https://www.ncbi.nlm.nih.gov/protein/NP_054862.1}{NP\_054862.1} supplied the transcript and
+protein references. Positions refer to the 290-residue precursor, including the signal
+peptide. ClinVar \href{https://www.ncbi.nlm.nih.gov/clinvar/variation/3906943/}{VCV003906943.1}
+records the allele as a literature-only assertion without
+assertion criteria. The source manifest lists access dates and points to the frozen
+database records containing accession and release information.
+
+Johnson and colleagues reported the observed RNA consequence r.530\_682del.\citep{johnson2024}
+I extracted the annotated coding sequence from NM\_014143.4 and deleted positions 530
+through 682 inclusively, using one-based coding
+coordinates. Because the deletion begins within a codon, I translated the joined nucleotide
+sequence directly. As checks, I compared the reference translation with UniProt and the
+reconstructed translation with the reference after removing residues 177–227. In both
+translations I excluded the stop codon from protein length. I adapted the transcript-aware
+mapping and regional confidence methods from my WNT1 homework for this PD-L1 analysis.
+
+\subsection*{Experimental structures and residue mapping}
+
+Coordinates came from the Protein Data Bank.\citep{wwpdb2019} The ectodomain set comprised
+3BIS, 3BIK, 3FN3 and 4Z18. The first two share a publication; 3BIK contains human PD-L1 with
+mouse PD-1, whereas 3BIS contains unliganded human PD-L1.\citep{lin2008} Structure 3FN3 is
+a separately determined unliganded structure.\citep{chen2010} Entry
+\href{https://doi.org/10.2210/pdb4Z18/pdb}{4Z18} is a released experimental dataset without
+a linked primary publication.
+The main human interface reference was 4ZQK.\citep{zak2015} Atezolizumab interfaces were
+mapped in 5X8L\citep{lee2017} and 5XXY.\citep{zhang2017}
+
+Polymer sequences were locally aligned to Q9NZQ7 with Biopython 1.88 PairwiseAligner: match
+2, mismatch \ensuremath{-}1, gap opening \ensuremath{-}6 and gap extension
+\ensuremath{-}0.3.\citep{cock2009} Human PD-L1 chains required more than 90 aligned
+positions and identity above 95\%. Atom-site label residue numbers were mapped through the
+construct sequence; purification tags were excluded. I used the first coordinate model,
+positive-occupancy non-hydrogen atoms and Biopython's selected alternative conformer. Chain
+identifiers in generated tables are mmCIF label identifiers. All seven ectodomain chains
+covered the entire annotated C2 domain and the patient interval. Individual domains were
+compared by least-squares superposition of all common C\ensuremath{\alpha} positions without
+outlier rejection.
+
+\subsection*{Contacts, geometry and positional controls}
+
+A native residue contact required at least one intrachain heavy-atom pair at distance
+\ensuremath{\leq}5 Å, with sensitivity analyses at 4 and 6 Å. Residue pairs separated by two
+or fewer positions in the canonical sequence were excluded. Distances were enumerated with
+SciPy 1.18.1 spatial trees.\citep{virtanen2020} The primary denominator was all reference
+contacts with both residues in C2, positions 133–225. A contact was counted as removed if
+either endpoint lay in 177–227; contacts between retained and deleted residues were counted
+separately. These are lost reference interactions, not energies or measurements from a
+relaxed variant model. To count each residue pair once, I reduced
+qualifying atom pairs to unordered residue pairs and retained the minimum interatomic
+distance for each pair. As an independent check, I used direct inter-residue distance
+calculations to reproduce the contact counts in 3BIS chain A. I measured the distance
+between the sulfur atoms of Cys155 and Cys209 and two separations across the deletion:
+C\ensuremath{\alpha}176 to C\ensuremath{\alpha}228, and the residue 176 carbonyl carbon to
+the residue 228 amide nitrogen. I tabulated flanking distances only when both atoms were
+resolved.
+
+Receptor and antibody contact residues used the same heavy-atom cutoffs across specified
+chain pairs. For 5X8L, I paired each PD-L1 copy with both Fab chains in its deposited biological
+assembly; 5XXY supplied an independent check. Sequence retention was calculated by
+intersecting each interface-residue set with the deletion interval.
+
+I enumerated all 56 windows of length 51 contained in residues 133–238, comprising C2 and
+the extracellular linker before the annotated transmembrane segment. I recorded
+glycosylation-site removal, native disulfide disruption, observed coverage and reference C2
+contact loss. This predefined interval preserves IgV and the membrane anchor in every
+comparison. I marked a disulfide as severed when a window removed exactly one member of
+the annotated cysteine pair. I counted the removal of both cysteines separately. For
+each window, the glycosylation count was the number of annotated asparagine positions it
+contained. Contact fractions always used the full set of observed C2 contacts in the
+reference chain at that cutoff. Windows are designed sensitivity controls, not observed alleles or equiprobable
+biological events; no enrichment test or clinical probability was calculated. Unobserved
+linker residues were flagged, and crystal copies were not treated as independent biological
+replicates.
+
+\subsection*{Wild-type confidence and computation}
+
+The AlphaFold2-derived AlphaFold Database monomer AF-Q9NZQ7-F1, model version 6,
+supplied wild-type local confidence and its 290 \ensuremath{\times}
+290 predicted aligned error (PAE) matrix.\citep{jumper2021,varadi2024}
+I read local confidence from the C\ensuremath{\alpha} B-factor field in the downloaded
+coordinate file and PAE from the paired matrix. Predicted local distance difference test
+(pLDDT) bands were \textgreater{}90, \textgreater{}70 to 90, \textgreater{}50 to 70 and
+\ensuremath{\leq}50. I retained directional PAE block means rather than assuming symmetry.
+These confidence measures concern the reference model, not pathogenicity or variant
+stability. Matplotlib 3.11.2 generated the original figures.\citep{hunter2007} Analysis used
+Python 3.12.16, NumPy 2.5.5 and pandas 3.1.2; the accompanying Linux conda lock records all
+dependencies. Scripts, cached inputs and full parameters permit offline rerunning.
+
+\section*{Results}
+
+\subsection*{Translation preserves the reading frame and receptor-binding domain}
+
+The canonical coding sequence contained 873 nucleotides, including its stop codon. Removing
+the reported 153 nucleotides yielded a 720-nucleotide coding sequence encoding 239 residues.
+Direct translation exactly reproduced p.Gly177\_Pro227del, rather than a frameshift or
+truncation of the downstream membrane anchor (\figurecallout{fig:sequence}). The RNA
+deletion begins within a codon; therefore, its protein consequence was checked by
+translation rather than inferred by dividing coordinate endpoints by three.
+
+All 109 IgV residues, positions 19–127, remain in the encoded protein. In contrast, the
+deletion removes 49 of the 93 annotated C2 residues, or 52.7\%, plus two residues
+immediately after that domain. It also removes the annotated glycosylation sites Asn192,
+Asn200 and Asn219, while retaining Asn35. The corresponding canonical sequons are NVT, NTT
+and NHT. Cys209 is deleted while Cys155 remains, interrupting the second annotated native
+disulfide pair. The signal peptide, transmembrane segment and cytoplasmic tail remain in the
+reconstructed sequence. Their retention establishes domain content, without demonstrating
+correct processing or membrane delivery.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.78\linewidth]{figure1_sequence.pdf}
+  \captionsetup{width=0.91\linewidth}
+  \caption{\textbf{Reconstruction and domain consequences of the inherited splice outcome.} (a) The
+published splice variant and observed RNA deletion are distinguished from the newly
+reconstructed protein sequence. (b) Canonical precursor positions are retained on both
+tracks: the dotted red interval marks residues absent from \ensuremath{\Delta}51 and is not
+a proposed conformation. Blue denotes IgV, teal C2, purple the transmembrane segment, and
+grey signal peptide, linkers or cytoplasmic tail. Gold triangles identify annotated N-linked
+glycosylation sites. (c) The patient deletion is distinguished from protein-defined
+engineered controls in the primary study. IgV, immunoglobulin variable-like domain; C2,
+second immunoglobulin-like domain; TM, transmembrane segment; 3NQ,
+Asn192Gln/Asn200Gln/Asn219Gln. Domain and modification annotations: UniProt Q9NZQ7.}
+  \label{fig:sequence}
+\end{figure}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.79\linewidth]{figure2_structural_damage.pdf}
+  \captionsetup{width=0.91\linewidth}
+  \caption{\textbf{Architectural losses mapped onto experimental human PD-L1 references.} (a)
+C\ensuremath{\alpha} trace of PDB 3BIS chain A, viewed in the plane of the first two
+principal coordinate axes with IgV uppermost. Blue denotes IgV; teal retained C2; red
+positions deleted in the clinical product; grey intervening or flanking residues. Gold
+markers show glycosylation-site C\ensuremath{\alpha} positions or the Cys155–Cys209 sulfur
+pair. The dashed black segment joins reference C\ensuremath{\alpha}176 and
+C\ensuremath{\alpha}228; it is a distance annotation, not a peptide bond. (b) Symmetric C2
+contact map: squares represent residue pairs with any heavy atoms \ensuremath{\leq}5 Å
+apart, excluding sequence separations \ensuremath{\leq}2. Red contacts involve deleted
+residues; teal contacts join retained residues. Pale red shading marks the deleted C2
+portion. Each pair is plotted twice but counted once. (c) Fractions of native C2 contacts
+involving deleted residues across seven chains: blue circles, 4 Å; red squares, 5 Å; teal
+triangles, 6 Å. Entries 3BIK and 3BIS share a publication; crystallographic copies are
+coordinate checks, not independent biological replicates. All structures are experimental
+references, with no deletion model shown.}
+  \label{fig:contacts}
+\end{figure}
+
+\subsection*{Reference architecture shows extensive C2 contact removal}
+
+Seven human ectodomain chains from four entries provided complete C2 coverage at resolutions
+of 1.952–2.70 Å. Independent C2 superpositions against 3BIS chain A gave
+C\ensuremath{\alpha} root-mean-square deviations of 0.29–0.91 Å, excluding self-comparison.
+Thus, the local fold used to identify removed contacts is consistent across this small
+coordinate set, without requiring identical interdomain orientations.
+
+In 3BIS chain A, 187 of 242 native C2 residue contacts at 5 Å involve the deleted interval,
+a removal fraction of 77.3\% (\figurecallout{fig:contacts}). Of these, 121 connect deleted
+residues to retained C2 residues; the remainder connect two deleted residues. Across all
+seven chains, the fraction ranges from 76.7\% to 78.1\%. Changing the cutoff gives ranges of
+76.0–79.0\% at 4 Å and 77.2–79.4\% at 6 Å. The principal observation therefore survives both
+coordinate and distance-threshold variation. These percentages describe the reference
+contact graph; they are not percentages of stability or function lost.
+
+In 3BIS chain A at 5 Å, 66 contacts lie entirely within the deleted interval and 55 lie
+entirely within the retained portion of C2. The 121 contacts that cross the deletion
+boundary therefore account for most of the reference contacts removed. This partition
+shows how often the deleted segment contacts the residual portion of C2 within the native
+structure.
+
+The native Cys155–Cys209 sulfur distances range from 2.02 to 2.08 Å, consistent with the
+annotated disulfide. Reference C\ensuremath{\alpha}176–C\ensuremath{\alpha}228 distances
+range from 23.39 to 24.33 Å in the six chains with both endpoints resolved. The
+corresponding carbonyl-carbon to amide-nitrogen distances are 21.85–22.61 Å. Joining those
+flanking residues requires structural rearrangement; simply erasing the deleted atoms cannot
+produce a physically continuous variant model. The retained Cys155 also lacks its native
+partner, although these coordinates cannot establish whether it remains free or forms an
+alternative disulfide.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.80\linewidth]{figure3_interfaces.pdf}
+  \captionsetup{width=0.91\linewidth}
+  \caption{\textbf{Contact residues survive as sequence despite architectural loss elsewhere.} (a)
+Experimental PDB 4ZQK C\ensuremath{\alpha} traces, projected onto the first two principal
+coordinate axes: blue, human PD-L1 IgV; grey, human PD-1; gold, PD-L1 positions with a
+receptor heavy atom within 5 Å. The crystallized ligand lacks C2. (b) The number of PD-L1
+residues contacting each indicated partner at 5 Å is shown as retained/total. Bars are blue
+for receptor complexes and teal for atezolizumab complexes. Structure 3BIK contains mouse
+PD-1 and human PD-L1. The 5X8L bar represents PD-L1 label chain A; all five copies and all
+three cutoffs are reported in the supplement. These counts concern retained encoded
+positions, not observed binding of the variant.}
+  \label{fig:interfaces}
+\end{figure}
+
+\subsection*{Mapped recognition residues remain in sequence}
+
+At 5 Å, the human complex 4ZQK contains 22 PD-L1 contact residues, all outside the deletion.
+The mixed-species complex 3BIK contains 21 such residues, also all retained. Atezolizumab
+contacts 28 PD-L1 residues in 5XXY and 27–29 across the five PD-L1 copies of 5X8L; every
+mapped residue remains in the encoded variant (\figurecallout{fig:interfaces}). This
+conclusion also holds at 4 and 6 Å.
+
+These structures distinguish a sequence statement from a folding statement. IgV-only
+constructs in 4ZQK, 5X8L and 5XXY cannot reveal how the deleted C2 domain affects
+full-length PD-L1. The 5X8L PD-L1 construct also carries Gln47Glu relative to Q9NZQ7, a
+difference identified during mapping; the unaltered sequence in the independently determined
+5XXY IgV region gives the same retention result. Contact-count differences between
+structures should consequently not be interpreted as affinity differences.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.80\linewidth]{figure4_positional_controls.pdf}
+  \captionsetup{width=0.91\linewidth}
+  \caption{\textbf{Matched-length positional controls show limited specificity.} Each start position
+defines a 51-residue window entirely contained in canonical positions 133–238. (a) Gold and
+teal steps show counts of annotated glycosylation sites removed and native disulfides
+severed, respectively. (b) Native C2 contact removal at 5 Å in experimental 3BIS chain A.
+Solid blue points mark fully resolved windows; open grey points flag windows containing
+unresolved linker positions. All C2 positions are resolved, so the contact denominator
+remains 242. The red point and dashed line mark the patient interval beginning at 177. These
+designed windows are sensitivity controls, not observed clinical alleles, and no probability
+or significance is assigned to their ranks.}
+  \label{fig:windows}
+\end{figure}
+
+\subsection*{Positional controls bound the specificity of the result}
+
+Other 51-residue deletions remove similar features (\figurecallout{fig:windows}).
+Twenty of the 56 windows remove all three C2 glycosylation sites, and 53 sever the
+Cys155–Cys209 pair. All 20 triple-site windows sever that pair. In 3BIS chain A, the
+windows remove 168 to 202 of 242 native C2 contacts. Sixteen windows remove more contacts
+than the patient interval, and six, including the patient window, tie at 187.
+
+The distinction between sequence and coordinate coverage matters here. All windows have
+complete C2 coordinates, but eight extend beyond the last resolved linker residue in 3BIS
+chain A (open points in \figurecallout{fig:windows}). Forty-eight windows have all 51
+positions resolved, including the patient interval. Twelve of those fully observed windows
+remove all three sites. Because contact counting is restricted to completely observed C2,
+unresolved linker atoms do not change its denominator. The controls support a broad
+vulnerability of this architecture to large deletions, rather than a unique numerical
+signature of the clinical allele.
+
+\subsection*{Reference-model confidence supports local mapping but limits topology claims}
+
+The wild-type AlphaFold model assigns mean pLDDT values of 96.05 to IgV, 95.70 to C2 and
+95.18 to the deleted interval. Across the full chain, 205 residues are above 90, 40 are
+above 70 to 90, 40 are above 50 to 70, and five are at or below 50. Mean within-domain PAE
+is 2.52 Å for IgV and 2.74 Å for C2; the two directional between-domain means are 5.99 and
+6.31 Å (Figure~S1).
+
+By contrast, directional mean PAE between IgV and the membrane segment is 25.48–28.90 Å. The
+reference model therefore provides no reliable membrane-relative orientation for a
+mechanistic claim about receptor presentation. High confidence inside the deleted region
+describes the wild-type domain; it neither predicts a correctly folded residual C2 domain
+nor contradicts variant loss of function.
+
+\FloatBarrier
+
+\section*{Discussion}
+
+\subsection*{Receptor recognition and protein processing}
+
+Zak and colleagues, discussed in my first seminar, mapped the human receptor
+interface to IgV.\citep{zak2015} Applying that map to the inherited splice product shows
+that retention of receptor-contact residues can coexist with extensive loss of C2 contacts.
+Gong and colleagues, discussed in the second seminar, showed that some secreted PD-L1
+isoforms sequester therapeutic antibodies.\citep{gong2019} The inherited deletion retains
+the membrane-anchor sequence and removes three membrane-proximal glycosylation sites. These
+differences limit extrapolation from the secreted isoforms to the clinical deletion.
+
+Shu and colleagues, discussed in the third seminar, associated Asn219 deglycosylation with
+nuclear redistribution and DNA repair in cancer models.\citep{shu2024} The inherited
+deletion removes Asn219 along with 50 other residues, including a native disulfide partner.
+Its effect on nuclear localization remains unresolved. Magiera-Mularz and colleagues,
+discussed in the fourth seminar, found species-dependent therapeutic recognition despite
+similar overall folds.\citep{magiera2021} This limits inference about human recognition from
+the mixed-species structure.
+
+Olinger and colleagues, presented by Orlova in seminar 4, showed that an apparently
+synonymous \textit{NPHP3} allele activates a cryptic splice donor.\citep{olinger2021} Their
+study illustrates why structural mapping must start with the observed RNA product. For
+\textit{CD274}, the RNA result directs attention to an internal deletion and a retained
+membrane anchor, with different structural implications from premature termination. Allegra
+and colleagues, presented by Chesnokova in seminar 3, found rapid lysosomal decay of an
+altered \ensuremath{\alpha}6 integrin despite normal messenger RNA
+levels.\citep{allegra2003} This motivates measuring PD-L1 processing and surface abundance
+directly.
+
+\begin{table}[!htbp]
+  \centering
+  \small
+  \caption{Evidence supporting and limiting the interpretation}
+  \label{tab:evidence}
+  \renewcommand{\arraystretch}{1.12}
+  \begin{tabularx}{\linewidth}{@{}YYYY@{}}
+    \toprule
+    \textbf{Evidence layer} & \textbf{Observation} & \textbf{Supported interpretation} & \textbf{What remains unestablished} \\
+    \midrule
+    Published human genetics and RNA
+      & Homozygous c.682+1G\textgreater{}A; observed r.530\_682del; neonatal diabetes \citep{johnson2024}
+      & A defined inherited allele produces the abnormal transcript
+      & Penetrance beyond the reported family \\[3pt]
+    New sequence reconstruction
+      & Exact p.Gly177\_Pro227del; 239 residues; signal and membrane-anchor sequences retained
+      & An in-frame architectural deletion
+      & Actual cellular delivery or membrane insertion \\[3pt]
+    New experimental-coordinate audit
+      & 76.7--78.1\% of native C2 contacts involve deleted residues at 5 Å
+      & Most native C2 contacts cannot persist unchanged
+      & Free-energy change or the variant's final fold \\[3pt]
+    Annotated features mapped to deletion
+      & Asn192, Asn200, Asn219 and Cys209 removed; Cys155 retained
+      & Loss of three sites and the native Cys155–Cys209 pair
+      & Glycan occupancy or alternative disulfides \\[3pt]
+    New interface mapping
+      & All 22 human PD-1 contact residues retained in sequence at 5 Å
+      & No direct sequence deletion of the mapped receptor contacts
+      & Preserved affinity, signaling or conformational integrity \\[3pt]
+    Designed positional controls
+      & Twenty of 56 windows remove the same three sites
+      & This feature combination is not unique to the patient interval
+      & Clinical pathogenicity of hypothetical windows \\[3pt]
+    \bottomrule
+  \end{tabularx}
+  \par\medskip
+\textit{Numbering uses NM\_014143.4/NP\_054862.1 and UniProt Q9NZQ7. C2 denotes the second
+immunoglobulin-like domain, residues 133–225. New coordinate measurements refer to wild-type
+experimental structures. The association and functional experiments belong to the cited
+primary study.}
+\end{table}
+
+\subsection*{Interpreting the inherited allele}
+
+Johnson and colleagues established aberrant RNA processing, reduced protein abundance and
+deficient checkpoint activity for this allele.\citep{johnson2024} Our analysis identifies
+the features removed by the encoded deletion and the receptor contacts it preserves in
+sequence (\tablecallout{tab:evidence}).
+
+Johnson and colleagues also observed loss of function in an engineered construct with three
+asparagine-to-glutamine substitutions that preserve the peptide backbone.\citep{johnson2024}
+Loss of glycosylation could contribute to the inherited variant's phenotype. The deletion
+additionally removes C2 contacts and a disulfide partner. Comparing folding, surface
+abundance and receptor binding for the deletion, the three-site construct and targeted
+disulfide variants could distinguish these effects.
+
+The reconstructed product remains in frame and lacks a premature stop codon.
+Variant-classification guidance requires that loss-of-function evidence be
+evaluated in the gene and transcript context.\citep{richards2015,abou2018} I do not assign
+a new clinical classification or use structural percentages as an additional independent
+diagnostic criterion. A splice predictor can nominate altered processing, but the
+experimental RNA outcome is more directly relevant than an uncalibrated new
+prediction.\citep{jaganathan2019}
+
+\subsection*{Clinical reach, current evidence and limitations}
+
+A preprint by Rao and colleagues reports intracellular retention, failed PD-1 pull-down and
+reduced vesicle-associated PD-L1 for the inherited deletion in a \ensuremath{\beta}-cell model,
+with reduced vesicle-associated PD-L1 in the same siblings' plasma.\citep{rao2026} The study
+was not peer reviewed. A shared mechanism with the distinct exon-3-skipped isoform remains unresolved.
+
+All geometric measurements come from reference proteins. Contact loss does not quantify
+stability, and annotated glycosylation sites do not establish occupancy. The small set of
+structures includes related crystal copies, and the designed windows assess sensitivity to
+deletion position. Neither supports population inference. Inherited PD-1 deficiency has a
+broader reported phenotype than the CD274 splice deficiency described
+here.\citep{johnson2024,ogishi2021} The structural measurements cannot explain that difference.
+
+\FloatBarrier
+
+\section*{Conclusion}
+
+The inherited \textit{CD274} deletion preserves mapped receptor-contact residues in sequence
+while removing more than half of C2, most of its native contacts, three glycosylation sites
+and one disulfide partner. Other 51-residue windows remove similar features. The residual
+C2 fold, the specific trafficking defect and quantitative receptor affinity remain unresolved.
+
+\section*{Declarations}
+
+\textbf{Data availability.} All analysis inputs, reconstructed sequences, scripts, figure
+sources and result tables are supplied in the accompanying local reproducibility package.
+Public source accessions, retrieval URLs and access dates are recorded in
+\texttt{data/raw/source\_manifest.json}. No variant structure was generated. The analysis
+scripts and source manifest are also available on GitHub at\\
+\href{https://github.com/danila-zol/structural-bioinformatics-coursework-itmo}{%
+\nolinkurl{https://github.com/danila-zol/structural-bioinformatics-coursework-itmo}}.
+
+\textbf{Conflict of interest.} No conflicts of interest are declared for this coursework
+analysis.
+
+\textbf{Acknowledgements.} I thank Orlova and Chesnokova for their seminar presentations.
+
+\textbf{Funding and ethics.} No new funding or participant recruitment was involved. Only
+publicly available structures, sequences and published findings were analysed; no
+unpublished individual-level clinical data are included.
+
+\textbf{AI use.} OpenAI Codex was used to assist with the code, literature search, summarizing of previous seminars, LaTeX formatting and final review of the manuscript for logical consistency, correct use of English and adherence to the grading criteria.
+
+\begin{thebibliography}{99}
+\fontsize{9}{10}\selectfont
+
+\bibitem{freeman2000}
+Freeman GJ, Long AJ, Iwai Y, Bourque K, Chernova T, Nishimura H, et al. Engagement of the
+Pd-1 Immunoinhibitory Receptor by a Novel B7 Family Member Leads to Negative Regulation of
+Lymphocyte Activation. \textit{The Journal of Experimental Medicine}. 2000;192(7):1027-1034.
+doi:\doi{10.1084/jem.192.7.1027}.
+
+\bibitem{keir2006}
+Keir ME, Liang SC, Guleria I, Latchman YE, Qipo A, Albacker LA, et al. Tissue expression of
+PD-L1 mediates peripheral T cell tolerance. \textit{The Journal of Experimental Medicine}.
+2006;203(4):883-895. doi:\doi{10.1084/jem.20051776}.
+
+\bibitem{zak2015}
+Zak KM, Kitel R, Przetocka S, Golik P, Guzik K, Musielak B, et al. Structure of the Complex
+of Human Programmed Death 1, PD-1, and Its Ligand PD-L1. \textit{Structure}.
+2015;23(12):2341-2348. doi:\doi{10.1016/j.str.2015.09.010}.
+
+\bibitem{johnson2024}
+Johnson MB, Ogishi M, Domingo-Vila C, De Franco E, Wakeling MN, Imane Z, et al. Human
+inherited PD-L1 deficiency is clinically and immunologically less severe than PD-1
+deficiency. \textit{J Exp Med}. 2024;221(6):e20231704. doi:\doi{10.1084/jem.20231704}.
+
+\bibitem{gong2019}
+Gong B, Kiyotani K, Sakata S, Nagano S, Kumehara S, Baba S, et al. Secreted PD-L1 variants
+mediate resistance to PD-L1 blockade therapy in non–small cell lung cancer. \textit{Journal
+of Experimental Medicine}. 2019;216(4):982-1000. doi:\doi{10.1084/jem.20180870}.
+
+\bibitem{li2016}
+Li CW, Lim SO, Xia W, Lee HH, Chan LC, Kuo CW, et al. Glycosylation and stabilization of
+programmed death ligand-1 suppresses T-cell activity. \textit{Nat Commun}. 2016;7(1):12632.
+doi:\doi{10.1038/ncomms12632}.
+
+\bibitem{shu2024}
+Shu Z, Dwivedi B, Switchenko JM, Yu DS, Deng X. PD-L1 deglycosylation promotes its nuclear
+translocation and accelerates DNA double-strand-break repair in cancer. \textit{Nat Commun}.
+2024;15(1):6830. doi:\doi{10.1038/s41467-024-51242-8}.
+
+\bibitem{magiera2021}
+Magiera-Mularz K, Kocik J, Musielak B, Plewka J, Sala D, Machula M, et al. Human and mouse
+PD-L1: similar molecular structure, but different druggability profiles. \textit{iScience}.
+2021;24(1):101960. doi:\doi{10.1016/j.isci.2020.101960}.
+
+\bibitem{uniprot2025}
+The UniProt Consortium, Bateman A, Martin MJ, Orchard S, Magrane M, Adesina A, et al.
+UniProt: the Universal Protein Knowledgebase in 2025. \textit{Nucleic Acids Research}.
+2025;53(D1):D609-D617. doi:\doi{10.1093/nar/gkae1010}.
+
+\bibitem{wwpdb2019}
+wwPDB consortium, Burley SK, Berman HM, Bhikadiya C, Bi C, Chen L, et al. Protein Data Bank:
+the single global archive for 3D macromolecular structure data. \textit{Nucleic Acids
+Research}. 2019;47(D1):D520-D528. doi:\doi{10.1093/nar/gky949}.
+
+\bibitem{lin2008}
+Lin DY, Tanaka Y, Iwasaki M, Gittis AG, Su HP, Mikami B, et al. The PD-1/PD-L1 complex
+resembles the antigen-binding Fv domains of antibodies and T cell receptors. \textit{Proc.
+Natl. Acad. Sci. U.S.A.}. 2008;105(8):3011-3016. doi:\doi{10.1073/pnas.0712278105}.
+
+\bibitem{chen2010}
+Chen Y, Liu P, Gao F, Cheng H, Qi J, Gao GF. A dimeric structure of PD-L1: functional units
+or evolutionary relics?. \textit{Protein Cell}. 2010;1(2):153-160.
+doi:\doi{10.1007/s13238-010-0022-1}.
+
+\bibitem{lee2017}
+Lee HT, Lee JY, Lim H, Lee SH, Moon YJ, Pyo HJ, et al. Molecular mechanism of PD-1/PD-L1
+blockade via anti-PD-L1 antibodies atezolizumab and durvalumab. \textit{Sci Rep}.
+2017;7(1):5532. doi:\doi{10.1038/s41598-017-06002-8}.
+
+\bibitem{zhang2017}
+Zhang F, Qi X, Wang X, Wei D, Wu J, Feng L, et al. Structural basis of the therapeutic
+anti-PD-L1 antibody atezolizumab. \textit{Oncotarget}. 2017;8(52):90215-90224.
+doi:\doi{10.18632/oncotarget.21652}.
+
+\bibitem{cock2009}
+Cock PJA, Antao T, Chang JT, Chapman BA, Cox CJ, Dalke A, et al. Biopython: freely available
+Python tools for computational molecular biology and bioinformatics.
+\textit{Bioinformatics}. 2009;25(11):1422-1423. doi:\doi{10.1093/bioinformatics/btp163}.
+
+\bibitem{virtanen2020}
+Virtanen P, Gommers R, Oliphant TE, Haberland M, Reddy T, Cournapeau D, et al. SciPy 1.0:
+fundamental algorithms for scientific computing in Python. \textit{Nat Methods}.
+2020;17(3):261-272. doi:\doi{10.1038/s41592-019-0686-2}.
+
+\bibitem{jumper2021}
+Jumper J, Evans R, Pritzel A, Green T, Figurnov M, Ronneberger O, et al. Highly accurate
+protein structure prediction with AlphaFold. \textit{Nature}. 2021;596(7873):583-589.
+doi:\doi{10.1038/s41586-021-03819-2}.
+
+\bibitem{varadi2024}
+Varadi M, Bertoni D, Magana P, Paramval U, Pidruchna I, Radhakrishnan M, et al. AlphaFold
+Protein Structure Database in 2024: providing structure coverage for over 214 million
+protein sequences. \textit{Nucleic Acids Research}. 2024;52(D1):D368-D375.
+doi:\doi{10.1093/nar/gkad1011}.
+
+\bibitem{hunter2007}
+Hunter JD. Matplotlib: A 2D Graphics Environment. \textit{Comput. Sci. Eng.}.
+2007;9(3):90-95. doi:\doi{10.1109/mcse.2007.55}.
+
+\bibitem{olinger2021}
+Olinger E, Alawi IA, Al Riyami MS, Salmi IA, Molinari E, Faqeih EA, et al. A discarded
+synonymous variant in             NPHP3             explains nephronophthisis and congenital
+hepatic fibrosis in several families. \textit{Human Mutation}. 2021;42(10):1221-1228.
+doi:\doi{10.1002/humu.24251}.
+
+\bibitem{allegra2003}
+Allegra M, Gagnoux-Palacios L, Gache Y, Roques S, Lestringant G, Ortonne JP, et al. Rapid
+Decay of \ensuremath{\alpha}6 Integrin Caused by a Mis-Sense Mutation in the Propeller
+Domain Results in Severe Junctional Epidermolysis Bullosa with Pyloric Atresia.
+\textit{Journal of Investigative Dermatology}. 2003;121(6):1336-1343.
+doi:\doi{10.1111/j.1523-1747.2003.12625.x}.
+
+\bibitem{richards2015}
+Richards S, Aziz N, Bale S, Bick D, Das S, Gastier-Foster J, et al. Standards and guidelines
+for the interpretation of sequence variants: a joint consensus recommendation of the
+American College of Medical Genetics and Genomics and the Association for Molecular
+Pathology. \textit{Genetics in Medicine}. 2015;17(5):405-424. doi:\doi{10.1038/gim.2015.30}.
+
+\bibitem{abou2018}
+Abou Tayoun AN, Pesaran T, DiStefano MT, Oza A, Rehm HL, Biesecker LG, et al.
+Recommendations for interpreting the loss of function PVS1 ACMG/AMP variant criterion.
+\textit{Human Mutation}. 2018;39(11):1517-1524. doi:\doi{10.1002/humu.23626}.
+
+\bibitem{jaganathan2019}
+Jaganathan K, Kyriazopoulou Panagiotopoulou S, McRae JF, Darbandi SF, Knowles D, Li YI, et
+al. Predicting Splicing from Primary Sequence with Deep Learning. \textit{Cell}.
+2019;176(3):535-548.e24. doi:\doi{10.1016/j.cell.2018.12.015}.
+
+\bibitem{rao2026}
+Rao C, Huang F, Roy S, Austin MC, Johnson MB, Kaylan KB, et al. A Novel PD-L1 Splice Isoform
+Modulates \ensuremath{\beta} Cell Communication in Response to Interferon Signaling. \textit{bioRxiv
+[preprint]}. Posted September 28, 2026. Not peer reviewed.
+doi:\doi{10.64898/2026.09.25.754099}.
+
+\bibitem{ogishi2021}
+Ogishi M, Yang R, Aytekin C, Langlais D, Bourgey M, Khan T, et al. Inherited PD-1 deficiency
+underlies tuberculosis and autoimmunity in a child. \textit{Nat Med}. 2021;27(9):1646-1654.
+doi:\doi{10.1038/s41591-021-01388-5}.
+
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,390 @@
+{
+  "access_date": "2026-12-20",
+  "note": "Frozen input snapshots; source release/accession versions are inside downloaded records. Timestamps explicitly identify their provenance. Checksums verify local integrity.",
+  "sources": [
+    {
+      "path": "data/raw/3BIK.cif",
+      "bytes": 719806,
+      "sha256": "5f12ce3d7dfa98175c0084bc8ea0e298c04003bd9ba6eff54c12fb621d3a23c5",
+      "url": "https://files.rcsb.org/download/3BIK.cif",
+      "retrieved_utc": "2026-12-20T08:26:42.943566+00:00",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/3BIS.cif",
+      "bytes": 392667,
+      "sha256": "031bbe676dd69bb983f0c8f956aeaae1d9be5253f8270bf3fe7802606c44f0f9",
+      "url": "https://files.rcsb.org/download/3BIS.cif",
+      "retrieved_utc": "2026-12-20T08:24:16Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/3FN3.cif",
+      "bytes": 376906,
+      "sha256": "beef37b93d8c6f8662c294ab6224f9029d8059e8cb0b3c1d36a53a57e333fb0f",
+      "url": "https://files.rcsb.org/download/3FN3.cif",
+      "retrieved_utc": "2026-12-20T08:26:43.555529+00:00",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/4Z18.cif",
+      "bytes": 701686,
+      "sha256": "e5d5991c1d4d76425e9075e2f30e49fcb457b0b51fc12713f57b1f3b6144eca6",
+      "url": "https://files.rcsb.org/download/4Z18.cif",
+      "retrieved_utc": "2026-12-20T08:26:44.608240+00:00",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/4ZQK.cif",
+      "bytes": 380653,
+      "sha256": "f5012ba58d76099ba77ce992562e7df4afead12632678548d4d4f00c268b485f",
+      "url": "https://files.rcsb.org/download/4ZQK.cif",
+      "retrieved_utc": "2026-12-20T08:24:13Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/5C3T.cif",
+      "bytes": 265760,
+      "sha256": "565195822bd8a01d9af6065a30b8687f9c70e4f799d12153854f0cc5db3ebd92",
+      "url": "https://files.rcsb.org/download/5C3T.cif",
+      "retrieved_utc": "2026-12-20T08:24:22Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/5J89.cif",
+      "bytes": 831552,
+      "sha256": "321a604f520452820ef9333fd2710b25d1529f92c5c736d500aac454bdbbbfe3",
+      "url": "https://files.rcsb.org/download/5J89.cif",
+      "retrieved_utc": "2026-12-20T08:24:17Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/5X8L.cif",
+      "bytes": 3858805,
+      "sha256": "03c8a08b3db369387198dd7697249342d262d95fa920bdc7dfee0c20f3cd9e0b",
+      "url": "https://files.rcsb.org/download/5X8L.cif",
+      "retrieved_utc": "2026-12-20T08:24:20Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/5XXY.cif",
+      "bytes": 1157269,
+      "sha256": "fcd49de058712ef7a88c4d4e5573b73d88b3750aade0aed9b51086b71ec3848f",
+      "url": "https://files.rcsb.org/download/5XXY.cif",
+      "retrieved_utc": "2026-12-20T08:24:22Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/6R3K.cif",
+      "bytes": 495731,
+      "sha256": "1bfd4eb11aeaf5d150d5fe97be84c16a800d5cc7818ab3ab2d2030cdcb8e054b",
+      "url": "https://files.rcsb.org/download/6R3K.cif",
+      "retrieved_utc": "2026-12-20T08:24:27Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/6SRU.cif",
+      "bytes": 2456204,
+      "sha256": "64aa6985953a47cd1c0fdc9dc1913f1caa38726557f22ac200d23a4a40e5d524",
+      "url": "https://files.rcsb.org/download/6SRU.cif",
+      "retrieved_utc": "2026-12-20T08:24:26Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/AF-Q9NZQ7-model.pdb",
+      "bytes": 195290,
+      "sha256": "90e3b759bfc301b5906f4fc49307af76badf2a8040fbae6f110fadb4142a7e12",
+      "url": "https://alphafold.ebi.ac.uk/files/AF-Q9NZQ7-F1-model_v6.pdb",
+      "retrieved_utc": "2026-12-20T08:24:45.487931+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/AF-Q9NZQ7-pae.json",
+      "bytes": 208698,
+      "sha256": "4aa8dc6c9122b0b61170fa3f3387441cea7d165e0753bf5d8fe169c15dd533f2",
+      "url": "https://alphafold.ebi.ac.uk/files/AF-Q9NZQ7-F1-predicted_aligned_error_v6.json",
+      "retrieved_utc": "2026-12-20T08:24:46.092038+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/NM_014143.4.gb",
+      "bytes": 20193,
+      "sha256": "82993eb68e5671442ec6b0f743ebb49bad796c1afda2be022cdf6eb0a0fbf5e5",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014143.4&rettype=gb&retmode=text",
+      "retrieved_utc": "2026-12-20T08:24:11Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/alphafold_metadata.json",
+      "bytes": 7637,
+      "sha256": "2c51b68db40e723693ef6e7afad819280e1c0e704d33fe1eebdbf01194626c55",
+      "url": "https://alphafold.ebi.ac.uk/api/prediction/Q9NZQ7",
+      "retrieved_utc": "2026-12-20T08:24:34.726829+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/clinvar_3906943_verified.xml",
+      "bytes": 7628,
+      "sha256": "d4900c7947337c388e76b6ae3deb3423807d1eaa93e7e81a962c01d73b8818ee",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&id=3906943&rettype=vcv&is_variationid=true",
+      "retrieved_utc": "2026-12-20T08:34:29.704699+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/gong2019.xml",
+      "bytes": 131622,
+      "sha256": "f5dc35afbc9133c0a11aa792a960ef93bff487b0f8a05f9bf5b13bcfe9369f18",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6446862/fullTextXML",
+      "retrieved_utc": "2026-12-20T08:23:59Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/johnson2024.xml",
+      "bytes": 269593,
+      "sha256": "f4c15879d4b8efe6ef07855b38b65166c97445cc2cebdb44e43dea534873d7a1",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11032109/fullTextXML",
+      "retrieved_utc": "2026-12-20T08:23:53Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/li2016.xml",
+      "bytes": 105168,
+      "sha256": "ca733f521b27a6430b940ef78f4a88b50728e6ce5ceadc0e6265beef3ba64bf2",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5013604/fullTextXML",
+      "retrieved_utc": "2026-12-20T08:26:47.722712+00:00",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/literature/abou2018.crossref.json",
+      "bytes": 9924,
+      "sha256": "7f3ba20d53958b091aa1837d390d1050a93e2cc6966c9327a9ae058ebd765fa4",
+      "url": "https://api.crossref.org/works/10.1002/humu.23626",
+      "retrieved_utc": "2026-12-20T08:29:11.080495+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/allegra2003.crossref.json",
+      "bytes": 20520,
+      "sha256": "7609b797079279c8799bca83a929d49d5046621e78be0b3c219d8dcdce8a3369",
+      "url": "https://api.crossref.org/works/10.1111/j.1523-1747.2003.12625.x",
+      "retrieved_utc": "2026-12-20T08:29:10.200217+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/chen2010.crossref.json",
+      "bytes": 17948,
+      "sha256": "13bbff520cf9607216beab2639a094851d810e2b8dec6b1d1231f0d032522850",
+      "url": "https://api.crossref.org/works/10.1007/s13238-010-0022-1",
+      "retrieved_utc": "2026-12-20T08:29:07.485554+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/cock2009.crossref.json",
+      "bytes": 23157,
+      "sha256": "d669012b24d3e7293a2c21582379be9541267201bcced92cfaaab6cbc7911c07",
+      "url": "https://api.crossref.org/works/10.1093/bioinformatics/btp163",
+      "retrieved_utc": "2026-12-20T08:29:10.438446+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/freeman2000.crossref.json",
+      "bytes": 16156,
+      "sha256": "18887fde15149d86f1bbc9ec59934ba6110aaa677e508f4e2c8b7c8c40bfa776",
+      "url": "https://api.crossref.org/works/10.1084/jem.192.7.1027",
+      "retrieved_utc": "2026-12-20T08:29:05.968210+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/gong2019.crossref.json",
+      "bytes": 22972,
+      "sha256": "0a5ecb313f771c302aff3a15301f7d721a158769ec4f44ef836f548f85386aae",
+      "url": "https://api.crossref.org/works/10.1084/jem.20180870",
+      "retrieved_utc": "2026-12-20T08:29:05.975763+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/hunter2007.crossref.json",
+      "bytes": 2230,
+      "sha256": "056acf1f1014afb7dd5748fa95b0f0626051dd17877ae7e0014f72884b462b4b",
+      "url": "https://api.crossref.org/works/10.1109/mcse.2007.55",
+      "retrieved_utc": "2026-12-20T08:29:10.737077+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/jaganathan2019.crossref.json",
+      "bytes": 20971,
+      "sha256": "3ca6111ab04a6f79c542fade6ac6faf5d02b100e35615d5bef6e9b96d407cbd2",
+      "url": "https://api.crossref.org/works/10.1016/j.cell.2018.12.015",
+      "retrieved_utc": "2026-12-20T08:29:11.525318+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/jumper2021.crossref.json",
+      "bytes": 39517,
+      "sha256": "36d9d1af519e2bc97bc052b85f819b6a9998df5c3163007f7f266c49ef7fbf0c",
+      "url": "https://api.crossref.org/works/10.1038/s41586-021-03819-2",
+      "retrieved_utc": "2026-12-20T08:29:08.648405+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/keir2006.crossref.json",
+      "bytes": 12424,
+      "sha256": "7f5da2f1392327c272b39750b478458e0a34f3c1fbe64c327dbe1b08befd3914",
+      "url": "https://api.crossref.org/works/10.1084/jem.20051776",
+      "retrieved_utc": "2026-12-20T08:29:05.194947+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/lee2017.crossref.json",
+      "bytes": 25451,
+      "sha256": "6186df90165bd9b955311a1f89b09e3e869792fbe67704a942a3b15de94e064a",
+      "url": "https://api.crossref.org/works/10.1038/s41598-017-06002-8",
+      "retrieved_utc": "2026-12-20T08:29:07.830893+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/li2016.crossref.json",
+      "bytes": 23110,
+      "sha256": "877e6dbb6276de2367b21c9757de3d06501b27181d1c61985cf85f2608a52276",
+      "url": "https://api.crossref.org/works/10.1038/ncomms12632",
+      "retrieved_utc": "2026-12-20T08:29:06.752342+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/lin2008.crossref.json",
+      "bytes": 9843,
+      "sha256": "18a38ddf256da05d317535f00aa292eb676d4973a494e3580fe3604b2a4771bf",
+      "url": "https://api.crossref.org/works/10.1073/pnas.0712278105",
+      "retrieved_utc": "2026-12-20T08:29:07.086203+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/magiera2021.crossref.json",
+      "bytes": 19522,
+      "sha256": "e47617a8918ce544609a27b2a3d6c6ba1f760ada0b8c1bb3133babde5ebdd319",
+      "url": "https://api.crossref.org/works/10.1016/j.isci.2020.101960",
+      "retrieved_utc": "2026-12-20T08:29:07.190082+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/ogishi2021.crossref.json",
+      "bytes": 42851,
+      "sha256": "d2840f38b5d02614f8c73f040f04c343296a693460772c47600c40858f2abf88",
+      "url": "https://api.crossref.org/works/10.1038/s41591-021-01388-5",
+      "retrieved_utc": "2026-12-20T08:29:11.973830+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/olinger2021.crossref.json",
+      "bytes": 12176,
+      "sha256": "ea13855c79839ea40310b745cb8f07920254b09caac1c54dce7772aaaafe87e7",
+      "url": "https://api.crossref.org/works/10.1002/humu.24251",
+      "retrieved_utc": "2026-12-20T08:29:08.050596+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/primary_pubmed_abstracts.xml",
+      "bytes": 217874,
+      "sha256": "51abcdeb748bd9ef287d4a43aaecd3ce1d7ce48a90716b75b20dfd0bfa02ff09",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=38634869,14675179,34212438,21203985,28717238,29163822,33437940,26602187,42856285&retmode=xml",
+      "retrieved_utc": "2026-12-20T08:31:14.621412+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/recent_splicing_preprint.xml",
+      "bytes": 130807,
+      "sha256": "33a0b91e8fd12aaca53eb6d4289267069b682dc7953525f26b3f1e8730ba6f9a",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13648448/fullTextXML",
+      "retrieved_utc": "2026-12-20T08:29:21.219013+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/richards2015.crossref.json",
+      "bytes": 11010,
+      "sha256": "70c2ec20b8c034cb9952da8a488ed18c9b19f665e4ac038bb84fc04c89e01a21",
+      "url": "https://api.crossref.org/works/10.1038/gim.2015.30",
+      "retrieved_utc": "2026-12-20T08:29:10.977761+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/shu2024.crossref.json",
+      "bytes": 29281,
+      "sha256": "41f027c68cef01786a7bde366f9e0340e24b18352224b77caf8e9be52b0da2b2",
+      "url": "https://api.crossref.org/works/10.1038/s41467-024-51242-8",
+      "retrieved_utc": "2026-12-20T08:29:10.486171+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/uniprot2025.crossref.json",
+      "bytes": 28676,
+      "sha256": "c9dee37e353add2e6b6a026fe1d4afe1582f4c69e12b207babdb966bf000ae1d",
+      "url": "https://api.crossref.org/works/10.1093/nar/gkae1010",
+      "retrieved_utc": "2026-12-20T08:29:09.303698+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/varadi2024.crossref.json",
+      "bytes": 17699,
+      "sha256": "f3493710edb2535f0e46b344bf46c0582a2ea312d27e76ab0ec453bd960a0740",
+      "url": "https://api.crossref.org/works/10.1093/nar/gkad1011",
+      "retrieved_utc": "2026-12-20T08:29:09.680861+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/virtanen2020.crossref.json",
+      "bytes": 52593,
+      "sha256": "3ecab65b189db632988e3399d744d489eec99192ecfda926c97151ea8eb9ab84",
+      "url": "https://api.crossref.org/works/10.1038/s41592-019-0686-2",
+      "retrieved_utc": "2026-12-20T08:29:11.057953+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/wwpdb2019.crossref.json",
+      "bytes": 29222,
+      "sha256": "56dc7d3763b5e0f0e1353682cb1fb1c8bf402978d9009bd5f5d7d1a67b69ab61",
+      "url": "https://api.crossref.org/works/10.1093/nar/gky949",
+      "retrieved_utc": "2026-12-20T08:29:10.132155+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/zak2015.crossref.json",
+      "bytes": 18184,
+      "sha256": "4cd4adaa00407a0a304f58964664325313cbb83c731a2df536b19b2c8a0051c7",
+      "url": "https://api.crossref.org/works/10.1016/j.str.2015.09.010",
+      "retrieved_utc": "2026-12-20T08:29:06.574766+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/literature/zhang2017.crossref.json",
+      "bytes": 14641,
+      "sha256": "72b99d744708dea7aa65da88f08a875672958b5c98a12c20145ce710e7106d4c",
+      "url": "https://api.crossref.org/works/10.18632/oncotarget.21652",
+      "retrieved_utc": "2026-12-20T08:29:07.936161+00:00",
+      "retrieval_time_source": "local file creation/modification time at retrieval"
+    },
+    {
+      "path": "data/raw/shu2024.xml",
+      "bytes": 180076,
+      "sha256": "ff95e3f96b6c2b6265986e1c608e6982f57f6ed38ade20338944a0762314eb5a",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11316045/fullTextXML",
+      "retrieved_utc": "2026-12-20T08:24:07Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/uniprot_Q9NZQ7.fasta",
+      "bytes": 394,
+      "sha256": "a5d44c2a2129b4ba6d64af647505064f595656a4935430b00c3c7611508de598",
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NZQ7.fasta",
+      "retrieved_utc": "2026-12-20T08:24:10Z",
+      "retrieval_time_source": "recorded request time"
+    },
+    {
+      "path": "data/raw/uniprot_Q9NZQ7.json",
+      "bytes": 78448,
+      "sha256": "75019fe5003b2c12772d477c33df881cc46d1d18b1ccd3b0d06fca0d009ec921",
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NZQ7.json",
+      "retrieved_utc": "2026-12-20T08:24:08Z",
+      "retrieval_time_source": "recorded request time"
+    }
+  ]
+}

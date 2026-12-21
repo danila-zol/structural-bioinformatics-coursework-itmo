@@ -1,0 +1,36 @@
+# Local environments and caches
+.conda/
+.cache/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded inputs and generated analysis outputs
+/data/*
+!/data/raw/
+/data/raw/*
+# The input restoration script reads this manifest.
+!/data/raw/source_manifest.json
+/figures/
+/logs/
+/results/
+*.log
+
+# Extracted course materials and intermediate notes
+/course_materials/
+/planning/
+coursework-review.md
+source-verification.md
+previous-presentations-notes.md
+guidelines.html
+index.html
+review-form.html
+notes.md
+
+# Packaged outputs
+/submission/archive_manifest.json
+*.zip
+*.tar
+*.tar.gz
+*.tgz

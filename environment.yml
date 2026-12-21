@@ -1,0 +1,23 @@
+name: pdl1-structural-coursework
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - biopython=1.88
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn
+  - requests
+  - beautifulsoup4
+  - pypdf
+  - python-pptx
+  - reportlab
+  - pillow
+  - pyyaml
+  - jinja2
+  - markdown
+  - psutil
+  - pypdfium2
